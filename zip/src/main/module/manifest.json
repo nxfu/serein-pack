@@ -1,0 +1,53 @@
+{
+  "id": "serein",
+  "name": "Serein",
+  "version": "1.0.4",
+  "author": "Serein",
+  "description": "Stream from your personal Serein addon links (Ephemera, TIDAL, Amazon Music, Apple Music, and Qobuz) with automatic fallback.",
+  "category": "sources",
+  "flairs": [
+    "Lossless",
+    "Hi-Res"
+  ],
+  "icon": "icon.png",
+  "banner": "banner.png",
+  "resources": [
+    "search",
+    "stream"
+  ],
+  "domains": [
+    "addon.serein.gaury.dev",
+    "api.serein.gaury.dev",
+    "serein.gaury.dev",
+    "serein-alt.gaury.dev",
+    "resources.tidal.com",
+    "im-fa.manifest.tidal.com",
+    "im-cf.manifest.tidal.com",
+    "sp-pr-fa.audio.tidal.com",
+    "sp-pr-cf.audio.tidal.com",
+    "sp-ad-fa.audio.tidal.com",
+    "sp-ad-cf.audio.tidal.com",
+    "ab-pr-fa.audio.tidal.com",
+    "ab-pr-cf.audio.tidal.com",
+    "en-pr-fa.audio.tidal.com",
+    "en-pr-cf.audio.tidal.com",
+    "amz-pr-fa.audio.tidal.com",
+    "amz-pr-cf.audio.tidal.com",
+    "cs-pr-cf.audio.tidal.com",
+    "lgf.audio.tidal.com",
+    "audio.tidal.com",
+    "streaming-qobuz-std.akamaized.net",
+    "streaming-qobuz-sec.akamaized.net",
+    "static.qobuz.com",
+    "m.media-amazon.com",
+    "images-na.ssl-images-amazon.com",
+    "images-eu.ssl-images-amazon.com",
+    "images-fe.ssl-images-amazon.com",
+    "is1-ssl.mzstatic.com",
+    "is2-ssl.mzstatic.com",
+    "is3-ssl.mzstatic.com",
+    "is4-ssl.mzstatic.com",
+    "is5-ssl.mzstatic.com"
+  ],
+  "code": "module.apk"
+}
